@@ -1,9 +1,7 @@
 import { navigate } from 'gatsby';
 
-// The original one-second wipe spent one sixth of its time fully covered.
-const holdDuration = 1000 / 6;
 const slideOptions = {
-  duration: (1000 - holdDuration) / 2,
+  duration: 300,
   easing: 'cubic-bezier(0.455, 0.03, 0.515, 0.955)',
   fill: 'forwards',
 };
@@ -59,7 +57,6 @@ export async function swipeOnClick(event, to) {
     await slide(cover, 100, 0);
     if (window.location.href !== from) return;
 
-    const covered = new Promise((resolve) => setTimeout(resolve, holdDuration));
     const destinationReady = new Promise((resolve) => {
       swipe.routeRendered = resolve;
       // Release the cover if a slow route never reaches Gatsby's update hook.
@@ -67,7 +64,7 @@ export async function swipeOnClick(event, to) {
     });
     navigate(to);
 
-    await Promise.all([covered, destinationReady]);
+    await destinationReady;
     await slide(cover, 0, -100);
   } finally {
     clearTimeout(revealTimeout);

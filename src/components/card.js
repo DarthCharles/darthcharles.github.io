@@ -3,6 +3,7 @@ import React from 'react';
 import { Card as GredaCard, CardContent } from '@darthcharles/greda';
 
 import karma from '../images/karma.png';
+import accountedFor from '../images/project-accounted-for.webp';
 import comal from '../images/project-comal.webp';
 import greda from '../images/project-greda.webp';
 import portfolio from '../images/project-portfolio.webp';
@@ -11,6 +12,7 @@ import translations from '../images/translations.gif';
 
 const cardImages = new Map([
   ['karma.png', karma],
+  ['project-accounted-for.webp', accountedFor],
   ['project-comal.webp', comal],
   ['project-greda.webp', greda],
   ['project-portfolio.webp', portfolio],

@@ -1,3 +1,9 @@
+- title: Accounted For
+  subtitle: I built a spending analyzer that uses card statements to show where your money goes and how spending changes over time.
+  link: https://github.com/DarthCharles/accounted-for
+  linkLabel: View source
+  image: project-accounted-for.webp
+
 - title: Comal
   subtitle: I built a React PWA and Rails API to make weekly meal planning easier. Meals saved in the library can be added to a weekly menu and turned into a shopping list.
   link: https://github.com/DarthCharles/meal_planner

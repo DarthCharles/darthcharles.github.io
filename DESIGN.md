@@ -207,7 +207,7 @@ The large Greda primary action is 48px tall with 32px side padding. It uses pale
 
 The slate bar holds a centered row of links with an 8px vertical inset and a 1px bottom rule. Link targets are at least 44px high. Hover and the current page both use gold text over navy. Current-page state is exposed through `aria-current="page"`. Keyboard focus adds a 2px gold outline with a 2px offset.
 
-For an eligible app bar click, a slate cover moves in from the right, holds until the route is ready and the minimum hold has elapsed, then exits left. The nominal sequence lasts one second, with about 417ms per slide and a minimum hold of about 167ms. The wipe is bypassed when reduced motion is requested. The behavior lives in `@src/navigation-transition.js`.
+For an eligible app bar click, a slate cover slides in from the right over 300ms. As soon as the destination is ready, the cover slides out to the left over another 300ms. The wipe is bypassed when reduced motion is requested. The behavior lives in `@src/navigation-transition.js`.
 
 ### Project and article cards
 
